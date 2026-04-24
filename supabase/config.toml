@@ -1,0 +1,4 @@
+project_id = "bzchyjwgmxyxwghjstcz"
+
+[functions.ai-analyzer]
+verify_jwt = false
